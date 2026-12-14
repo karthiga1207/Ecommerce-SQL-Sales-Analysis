@@ -1,0 +1,151 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date
+1,Divya,Kumar,divya.kumar1@example.com,9362950628,Kolkata,West Bengal,2024-08-16
+2,Revathi,Sharma,revathi.sharma2@example.com,9685582861,Madurai,Tamil Nadu,2024-03-30
+3,Kavya,Kumar,kavya.kumar3@example.com,,Kochi,Kerala,2024-08-11
+4,Harish,Menon,harish.menon4@example.com,,Bengaluru,Karnataka,2024-07-22
+5,Ganesh,Gupta,ganesh.gupta5@example.com,9336696312,Ahmedabad,Gujarat,2025-04-04
+6,Vikram,Rao,vikram.rao6@example.com,9914763202,Kochi,Kerala,2024-06-12
+7,Kavya,Nair,kavya.nair7@example.com,9331191390,Ahmedabad,Gujarat,2024-12-10
+8,Karthik,Patel,karthik.patel8@example.com,,Coimbatore,Tamil Nadu,2024-12-18
+9,Vikram,Rao,vikram.rao9@example.com,,Kochi,Kerala,2025-04-15
+10,Divya,Verma,divya.verma10@example.com,9692749116,Delhi,Delhi,2024-10-27
+11,Deepa,Verma,deepa.verma11@example.com,9719927151,Kolkata,West Bengal,2024-07-15
+12,Karthik,Kumar,karthik.kumar12@example.com,9930075810,Ahmedabad,Gujarat,2024-10-23
+13,Keerthana,Iyer,keerthana.iyer13@example.com,9508157429,Coimbatore,Tamil Nadu,2024-10-11
+14,Ganesh,Pillai,ganesh.pillai14@example.com,9497478786,Pune,Maharashtra,2024-12-29
+15,Nandhini,Reddy,nandhini.reddy15@example.com,9833953718,Bengaluru,Karnataka,2025-10-25
+16,Deepa,Das,deepa.das16@example.com,9882893941,Coimbatore,Tamil Nadu,2024-09-07
+17,Naveen,Patel,naveen.patel17@example.com,9787194506,Madurai,Tamil Nadu,2025-07-24
+18,Nandhini,Nair,nandhini.nair18@example.com,9933223566,Bengaluru,Karnataka,2024-02-27
+19,Dinesh,Kumar,dinesh.kumar19@example.com,9530747414,Bengaluru,Karnataka,2024-10-01
+20,Arjun,Verma,arjun.verma20@example.com,9870854579,Coimbatore,Tamil Nadu,2024-11-18
+21,Ganesh,Singh,ganesh.singh21@example.com,9790256940,Bengaluru,Karnataka,2025-04-14
+22,Vikram,Raj,vikram.raj22@example.com,9702764446,Madurai,Tamil Nadu,2025-07-05
+23,Revathi,Menon,revathi.menon23@example.com,9726563708,Mysuru,Karnataka,2025-02-12
+24,Meena,Raj,meena.raj24@example.com,9197613238,Hyderabad,Telangana,2024-02-18
+25,Rahul,Das,rahul.das25@example.com,9830661141,Coimbatore,Tamil Nadu,2025-03-08
+26,Karthik,Patel,karthik.patel26@example.com,9602564736,Kochi,Kerala,2025-06-25
+27,Swathi,Pillai,swathi.pillai27@example.com,9830448745,Mysuru,Karnataka,2024-04-27
+28,Prakash,Krishnan,prakash.krishnan28@example.com,9925276600,Kolkata,West Bengal,2025-10-18
+29,Divya,Reddy,divya.reddy29@example.com,9587182120,Hyderabad,Telangana,2024-01-04
+30,Prakash,Gupta,prakash.gupta30@example.com,9637500247,Ahmedabad,Gujarat,2024-07-01
+31,Janani,Sharma,janani.sharma31@example.com,9420452650,Delhi,Delhi,2025-10-16
+32,Deepa,Iyer,deepa.iyer32@example.com,9918739736,Delhi,Delhi,2024-06-14
+33,Sanjay,Verma,sanjay.verma33@example.com,9100614068,Delhi,Delhi,2025-09-05
+34,Pooja,Kumar,pooja.kumar34@example.com,,Hyderabad,Telangana,2025-01-06
+35,Meena,Kumar,meena.kumar35@example.com,9709194872,Mysuru,Karnataka,2024-03-21
+36,Revathi,Singh,revathi.singh36@example.com,9916690353,Coimbatore,Tamil Nadu,2025-06-29
+37,Rahul,Das,rahul.das37@example.com,9690347116,Madurai,Tamil Nadu,2024-06-18
+38,Harish,Pillai,harish.pillai38@example.com,9327416584,Mysuru,Karnataka,2025-07-06
+39,Ajay,Iyer,ajay.iyer39@example.com,9528414718,Ahmedabad,Gujarat,2025-11-18
+40,Lakshmi,Singh,lakshmi.singh40@example.com,9584779555,Kolkata,West Bengal,2024-05-03
+41,Meena,Sharma,meena.sharma41@example.com,9731691672,Bengaluru,Karnataka,2025-07-21
+42,Manoj,Iyer,manoj.iyer42@example.com,,Bengaluru,Karnataka,2025-10-08
+43,Meena,Sharma,meena.sharma43@example.com,9454794895,Chennai,Tamil Nadu,2024-03-13
+44,Meena,Reddy,meena.reddy44@example.com,9330035022,Delhi,Delhi,2025-07-06
+45,Revathi,Verma,revathi.verma45@example.com,9718702544,Madurai,Tamil Nadu,2025-04-29
+46,Bhavana,Singh,bhavana.singh46@example.com,9304451095,Bengaluru,Karnataka,2024-04-06
+47,Nandhini,Patel,nandhini.patel47@example.com,9541417711,Coimbatore,Tamil Nadu,2025-04-23
+48,Priya,Das,priya.das48@example.com,9793830224,Ahmedabad,Gujarat,2024-04-10
+49,Rohan,Gupta,rohan.gupta49@example.com,9217326729,Chennai,Tamil Nadu,2024-09-11
+50,Arjun,Krishnan,arjun.krishnan50@example.com,9552991960,Bengaluru,Karnataka,2024-07-06
+51,Naveen,Iyer,naveen.iyer51@example.com,9180943908,Mysuru,Karnataka,2025-03-29
+52,Divya,Kumar,divya.kumar52@example.com,9680451872,Delhi,Delhi,2024-01-16
+53,Janani,Rao,janani.rao53@example.com,9278575192,Coimbatore,Tamil Nadu,2025-02-20
+54,Pooja,Iyer,pooja.iyer54@example.com,9162959284,Pune,Maharashtra,2024-06-17
+55,Aarav,Patel,aarav.patel55@example.com,9941889393,Mumbai,Maharashtra,2025-04-10
+56,Kavya,Gupta,kavya.gupta56@example.com,9941128035,Mysuru,Karnataka,2025-07-23
+57,Ajay,Singh,ajay.singh57@example.com,9418587604,Kolkata,West Bengal,2024-08-10
+58,Manoj,Gupta,manoj.gupta58@example.com,9903132646,Chennai,Tamil Nadu,2024-11-17
+59,Priya,Menon,priya.menon59@example.com,9670292350,Chennai,Tamil Nadu,2024-06-10
+60,Harish,Sharma,harish.sharma60@example.com,9173574218,Chennai,Tamil Nadu,2025-09-01
+61,Nandhini,Pillai,nandhini.pillai61@example.com,9228727266,Coimbatore,Tamil Nadu,2025-08-06
+62,Manoj,Menon,manoj.menon62@example.com,,Bengaluru,Karnataka,2024-03-24
+63,Nandhini,Menon,nandhini.menon63@example.com,9439699535,Mumbai,Maharashtra,2024-09-24
+64,Nandhini,Gupta,nandhini.gupta64@example.com,9385201412,Bengaluru,Karnataka,2025-02-09
+65,Nandhini,Das,nandhini.das65@example.com,9439492674,Madurai,Tamil Nadu,2024-03-15
+66,Naveen,Menon,naveen.menon66@example.com,9207354053,Chennai,Tamil Nadu,2024-03-16
+67,Arjun,Krishnan,arjun.krishnan67@example.com,9474745382,Delhi,Delhi,2024-03-11
+68,Lakshmi,Reddy,lakshmi.reddy68@example.com,9995226828,Bengaluru,Karnataka,2025-07-10
+69,Anitha,Menon,anitha.menon69@example.com,9966616964,Ahmedabad,Gujarat,2025-10-31
+70,Aarav,Das,aarav.das70@example.com,9421455482,Delhi,Delhi,2025-11-10
+71,Prakash,Raj,prakash.raj71@example.com,9214929002,Coimbatore,Tamil Nadu,2025-07-20
+72,Vikram,Reddy,vikram.reddy72@example.com,9870530217,Madurai,Tamil Nadu,2024-12-17
+73,Nandhini,Das,nandhini.das73@example.com,9642678844,Bengaluru,Karnataka,2025-05-15
+74,Prakash,Verma,prakash.verma74@example.com,9199104722,Mysuru,Karnataka,2025-10-11
+75,Dinesh,Reddy,dinesh.reddy75@example.com,,Mumbai,Maharashtra,2024-12-07
+76,Ganesh,Reddy,ganesh.reddy76@example.com,9574417266,Madurai,Tamil Nadu,2025-07-18
+77,Kavya,Krishnan,kavya.krishnan77@example.com,,Ahmedabad,Gujarat,2024-03-18
+78,Prakash,Raj,prakash.raj78@example.com,9996139578,Ahmedabad,Gujarat,2025-01-13
+79,Swathi,Raj,swathi.raj79@example.com,9144913399,Kochi,Kerala,2024-11-11
+80,Prakash,Verma,prakash.verma80@example.com,9142836793,Hyderabad,Telangana,2025-01-01
+81,Nandhini,Iyer,nandhini.iyer81@example.com,9479759538,Bengaluru,Karnataka,2025-07-27
+82,Deepa,Gupta,deepa.gupta82@example.com,9354194771,Mumbai,Maharashtra,2024-06-15
+83,Prakash,Patel,prakash.patel83@example.com,,Madurai,Tamil Nadu,2024-12-06
+84,Bhavana,Das,bhavana.das84@example.com,9970535450,Mumbai,Maharashtra,2024-09-11
+85,Sneha,Rao,sneha.rao85@example.com,9510751046,Mysuru,Karnataka,2024-02-09
+86,Meena,Iyer,meena.iyer86@example.com,9594246837,Pune,Maharashtra,2024-12-24
+87,Dinesh,Rao,dinesh.rao87@example.com,9339362341,Mysuru,Karnataka,2024-01-25
+88,Arjun,Patel,arjun.patel88@example.com,9174539964,Kolkata,West Bengal,2024-10-12
+89,Ganesh,Krishnan,ganesh.krishnan89@example.com,9675757257,Hyderabad,Telangana,2024-12-05
+90,Divya,Verma,divya.verma90@example.com,9291735734,Chennai,Tamil Nadu,2025-08-17
+91,Priya,Sharma,priya.sharma91@example.com,9471178705,Mysuru,Karnataka,2024-11-17
+92,Deepa,Krishnan,deepa.krishnan92@example.com,,Mumbai,Maharashtra,2025-08-13
+93,Vikram,Kumar,vikram.kumar93@example.com,9101815992,Bengaluru,Karnataka,2025-06-16
+94,Nandhini,Gupta,nandhini.gupta94@example.com,9891388192,Delhi,Delhi,2025-11-17
+95,Lakshmi,Patel,lakshmi.patel95@example.com,,Bengaluru,Karnataka,2025-11-11
+96,Deepa,Nair,deepa.nair96@example.com,9233815413,Hyderabad,Telangana,2024-11-03
+97,Anitha,Das,anitha.das97@example.com,9532074125,Delhi,Delhi,2024-10-29
+98,Rahul,Iyer,rahul.iyer98@example.com,9507104143,Delhi,Delhi,2025-11-24
+99,Prakash,Raj,prakash.raj99@example.com,9423142470,Ahmedabad,Gujarat,2025-02-19
+100,Dinesh,Kumar,dinesh.kumar100@example.com,9325681936,Delhi,Delhi,2025-03-16
+101,Deepa,Das,deepa.das101@example.com,9574364121,Kochi,Kerala,2025-03-28
+102,Arjun,Krishnan,arjun.krishnan102@example.com,9954725078,Kolkata,West Bengal,2024-06-22
+103,Karthik,Reddy,karthik.reddy103@example.com,9779615069,Kolkata,West Bengal,2025-09-26
+104,Karthik,Pillai,karthik.pillai104@example.com,9352188235,Hyderabad,Telangana,2025-11-19
+105,Meena,Rao,meena.rao105@example.com,9126226563,Mysuru,Karnataka,2024-02-17
+106,Pooja,Menon,pooja.menon106@example.com,9178198716,Bengaluru,Karnataka,2025-04-11
+107,Prakash,Das,prakash.das107@example.com,9871318048,Mumbai,Maharashtra,2025-01-28
+108,Rohan,Iyer,rohan.iyer108@example.com,9838328947,Pune,Maharashtra,2024-01-06
+109,Sanjay,Patel,sanjay.patel109@example.com,9963406382,Coimbatore,Tamil Nadu,2025-06-14
+110,Priya,Krishnan,priya.krishnan110@example.com,9230307805,Pune,Maharashtra,2025-04-12
+111,Bhavana,Singh,bhavana.singh111@example.com,9700141462,Madurai,Tamil Nadu,2025-09-01
+112,Sanjay,Verma,sanjay.verma112@example.com,9975106572,Hyderabad,Telangana,2025-05-31
+113,Dinesh,Verma,dinesh.verma113@example.com,9270894498,Mumbai,Maharashtra,2025-05-01
+114,Vikram,Rao,vikram.rao114@example.com,9784683755,Pune,Maharashtra,2024-10-10
+115,Pooja,Das,pooja.das115@example.com,9572309605,Delhi,Delhi,2024-03-20
+116,Anitha,Iyer,anitha.iyer116@example.com,9443285529,Ahmedabad,Gujarat,2025-07-07
+117,Rahul,Raj,rahul.raj117@example.com,9845122940,Coimbatore,Tamil Nadu,2024-06-05
+118,Arjun,Sharma,arjun.sharma118@example.com,9455281184,Ahmedabad,Gujarat,2025-07-09
+119,Kavya,Kumar,kavya.kumar119@example.com,9551125671,Pune,Maharashtra,2025-02-02
+120,Ajay,Kumar,ajay.kumar120@example.com,9922050912,Kochi,Kerala,2025-08-12
+121,Pooja,Kumar,pooja.kumar121@example.com,9420632895,Mumbai,Maharashtra,2025-02-03
+122,Swathi,Gupta,swathi.gupta122@example.com,9958851904,Mumbai,Maharashtra,2025-09-09
+123,Pooja,Iyer,pooja.iyer123@example.com,9621454127,Bengaluru,Karnataka,2024-01-30
+124,Suresh,Das,suresh.das124@example.com,9534131719,Mumbai,Maharashtra,2024-06-18
+125,Janani,Raj,janani.raj125@example.com,9673510887,Pune,Maharashtra,2024-01-28
+126,Manoj,Menon,manoj.menon126@example.com,9190137896,Mumbai,Maharashtra,2025-10-20
+127,Rahul,Pillai,rahul.pillai127@example.com,9153992714,Mumbai,Maharashtra,2024-09-23
+128,Suresh,Iyer,suresh.iyer128@example.com,9462388455,Mumbai,Maharashtra,2025-01-23
+129,Sanjay,Pillai,sanjay.pillai129@example.com,9996478772,Mysuru,Karnataka,2024-03-24
+130,Aarav,Gupta,aarav.gupta130@example.com,9475767056,Pune,Maharashtra,2024-08-17
+131,Karthik,Rao,karthik.rao131@example.com,9143226844,Kolkata,West Bengal,2024-02-01
+132,Arjun,Pillai,arjun.pillai132@example.com,,Bengaluru,Karnataka,2024-06-05
+133,Rahul,Singh,rahul.singh133@example.com,9705557720,Bengaluru,Karnataka,2024-08-11
+134,Ajay,Reddy,ajay.reddy134@example.com,9280162221,Pune,Maharashtra,2025-09-12
+135,Revathi,Gupta,revathi.gupta135@example.com,,Kochi,Kerala,2024-06-16
+136,Divya,Menon,divya.menon136@example.com,,Mysuru,Karnataka,2024-11-15
+137,Nandhini,Verma,nandhini.verma137@example.com,9525904456,Kochi,Kerala,2024-07-22
+138,Manoj,Gupta,manoj.gupta138@example.com,9360757540,Coimbatore,Tamil Nadu,2024-04-14
+139,Sanjay,Reddy,sanjay.reddy139@example.com,9744687060,Ahmedabad,Gujarat,2024-05-03
+140,Bhavana,Kumar,bhavana.kumar140@example.com,9559967386,Kochi,Kerala,2025-11-08
+141,Karthik,Krishnan,karthik.krishnan141@example.com,9113585139,Hyderabad,Telangana,2025-03-06
+142,Divya,Patel,divya.patel142@example.com,9782454310,Pune,Maharashtra,2025-04-15
+143,Rahul,Patel,rahul.patel143@example.com,9660221300,Ahmedabad,Gujarat,2025-10-28
+144,Deepa,Rao,deepa.rao144@example.com,9931764920,Mysuru,Karnataka,2025-05-10
+145,Kavya,Pillai,kavya.pillai145@example.com,9388187517,Pune,Maharashtra,2024-11-26
+146,Dinesh,Verma,dinesh.verma146@example.com,,Bengaluru,Karnataka,2025-04-06
+147,Sanjay,Singh,sanjay.singh147@example.com,9817461907,Bengaluru,Karnataka,2025-01-23
+148,Aarav,Singh,aarav.singh148@example.com,9295249057,Hyderabad,Telangana,2025-05-14
+149,Lakshmi,Rao,lakshmi.rao149@example.com,9400281010,Bengaluru,Karnataka,2025-09-02
+150,Prakash,Reddy,prakash.reddy150@example.com,9654724287,Ahmedabad,Gujarat,2024-07-14

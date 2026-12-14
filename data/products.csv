@@ -1,0 +1,41 @@
+product_id,product_name,category_id,price
+1,Wireless Earbuds,1,2499
+2,Bluetooth Speaker,1,1999
+3,Smart Watch,1,4999
+4,Power Bank 20000mAh,1,1799
+5,USB-C Charger,1,799
+6,Gaming Mouse,1,1299
+7,Mechanical Keyboard,1,3499
+8,Webcam HD,1,2299
+9,Men's Cotton T-Shirt,2,599
+10,Women's Kurti,2,899
+11,Denim Jeans,2,1599
+12,Running Shoes,2,2799
+13,Leather Wallet,2,699
+14,Hoodie,2,1399
+15,Sunglasses,2,999
+16,Non-stick Cookware Set,3,2499
+17,Mixer Grinder,3,3299
+18,Air Fryer,3,5499
+19,Water Bottle Steel,3,499
+20,Bedsheet Set,3,1199
+21,LED Desk Lamp,3,899
+22,Python Programming Book,4,499
+23,Data Science Handbook,4,799
+24,SQL Cookbook,4,649
+25,Novel - Bestseller,4,349
+26,Self-Help Book,4,399
+27,Children's Story Set,4,549
+28,Face Wash,5,249
+29,Moisturizer,5,449
+30,Perfume,5,1299
+31,Hair Dryer,5,1599
+32,Lipstick Set,5,699
+33,Yoga Mat,6,799
+34,Dumbbell Set 10kg,6,1899
+35,Badminton Racket,6,1199
+36,Football,6,899
+37,Cycling Gloves,6,449
+38,Skipping Rope,6,199
+39,Vintage Typewriter,3,8999
+40,Premium Chess Set,6,2999
